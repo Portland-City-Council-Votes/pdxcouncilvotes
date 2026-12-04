@@ -135,7 +135,7 @@ A scheduled Claude routine runs this once a day in a fresh cloud session. It nev
 `data/meetings.csv` is the source of truth. As of Dec 4, 2026:
 
 - **Done:** every meeting from Jan 2, 2025 through Dec 2-3, 2026 (74 held meetings, 233 major items, 76 of them split votes).
-- **Motions:** 385 roll calls across all held meetings (Jan 2025 - Dec 2, 2026) are in `data/motions.csv`.
+- **Motions:** 387 roll calls across all held meetings (Jan 2025 - Dec 3, 2026) are in `data/motions.csv`.
 - **Nov 12, 2026:** logged 2026-311, 312, 343, 393, 387, 371 (second readings), 386 and 412. Still to log at their final votes: 2026-372 (continued as amended again), 2026-344 (pulled from the consent agenda, no vote), 2026-411 (referred back to the Mayor's office), 2026-308 (postponed Nov 4).
 - **Nov 18-19, 2026 (done):** logged 2026-396 (Investment Policy, Adopted as amended, 7-2; Clark and Ryan Nay). Still to log at their final votes on Dec 2: 2026-401 and 400 (eminent domain, PBOT) and 2026-346 (second readings); 2026-372 (continued as amended) and 2026-348 (CEO Pay Ratio Surtax, continued).
 - **Dec 2-3, 2026 (done):** logged 2026-401, 400 and 346 (second readings, Dec 2). Still to log at their final votes: 2026-372 (passed to second reading as amended Dec 2), 2026-348 (CEO Pay Ratio Surtax, passed to second reading as amended Dec 3), 2026-423 (AI procurement moratorium, continued). Skipped: settlements 2026-433 ($485,000), 434 ($75,000) and 435 ($109,000, passed to second reading), all under $1M and not split; appointment 2026-398.
