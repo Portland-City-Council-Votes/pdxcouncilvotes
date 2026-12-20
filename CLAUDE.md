@@ -132,7 +132,7 @@ A scheduled Claude routine runs this once a day in a fresh cloud session. It nev
 
 ## Progress
 
-`data/meetings.csv` is the source of truth. As of Dec 18, 2026:
+`data/meetings.csv` is the source of truth. As of Dec 20, 2026:
 
 - **Done:** every meeting from Jan 2, 2025 through Dec 16-17, 2026 (76 held meetings): 248 rows in votes.csv.
 - **Motions:** 395 roll calls across all held meetings (Jan 2025 - Dec 17, 2026) are in `data/motions.csv`.
